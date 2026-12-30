@@ -1,0 +1,24 @@
+# CVHO Extended Coverage 0.1.0 - Cyberpunk 2077 2.51
+# TweakXL only; changes on existing flats, no new records.
+CarDrivingFrictionPreset.Asphalt_Default_AWD.frictionLatMultiplier: 2.2
+CarDrivingFrictionPreset.Asphalt_Default_AWD.frictionLongMultiplier: 1.4
+CarDrivingFrictionPreset.Asphalt_Default_FWD.frictionLatMultiplier: 2.2
+CarDrivingFrictionPreset.Asphalt_Default_FWD.frictionLongMultiplier: 1.4
+CarDrivingFrictionPreset.Asphalt_Truck.frictionLatMultiplier: 2.2
+CarDrivingFrictionPreset.Asphalt_Truck.frictionLongMultiplier: 1.55
+CarDrivingFrictionPreset.Ground_Truck.frictionLatMultiplier: 1.85
+CarDrivingFrictionPreset.Ground_Truck.frictionLongMultiplier: 1.3
+CarDrivingFrictionPreset.Sand_Truck.frictionLatMultiplier: 1.28
+CarDrivingFrictionPreset.Sand_Truck.frictionLongMultiplier: 0.98
+CarDrivingFrictionPreset.Asphalt_Nomad.frictionLatMultiplier: 1.85
+CarDrivingFrictionPreset.Asphalt_Nomad.frictionLongMultiplier: 1.2
+CarDrivingFrictionPreset.Ground_Nomad.frictionLatMultiplier: 1.4
+CarDrivingFrictionPreset.Ground_Nomad.frictionLongMultiplier: 1.12
+CarDrivingFrictionPreset.Sand_Nomad.frictionLatMultiplier: 1.15
+CarDrivingFrictionPreset.Sand_Nomad.frictionLongMultiplier: 1.0
+CarDrivingFrictionPreset.Asphalt_Nomad_Sport.frictionLatMultiplier: 2.15
+CarDrivingFrictionPreset.Asphalt_Nomad_Sport.frictionLongMultiplier: 1.35
+CarDrivingFrictionPreset.Ground_Nomad_Sport.frictionLatMultiplier: 1.42
+CarDrivingFrictionPreset.Ground_Nomad_Sport.frictionLongMultiplier: 1.15
+CarDrivingFrictionPreset.Sand_Nomad_Sport.frictionLatMultiplier: 0.95
+CarDrivingFrictionPreset.Sand_Nomad_Sport.frictionLongMultiplier: 0.68

@@ -1,0 +1,14 @@
+# CVHO Extended Coverage 0.1.0 - Cyberpunk 2077 2.51
+# TweakXL only; changes on existing flats, no new records.
+Vehicle.VehicleDriveModelDataDefault_2w.bikeMaxTilt: 50
+Vehicle.VehicleDriveModelDataDefault_2w.bikeTiltReturnSpeed: 55
+Vehicle.VehicleDriveModelDataDefault_2w.bikeTiltSpeed: 60
+Vehicle.v_sportbike2_arch_sport_inline1.bikeMaxTilt: 60
+Vehicle.v_sportbike2_arch_sport_inline1.bikeTiltReturnSpeed: 55
+Vehicle.v_sportbike2_arch_sport_inline1.bikeTiltSpeed: 60
+Vehicle.v_sportbike1_yaiba_kusanagi_tyger_inline1.bikeMaxTilt: 50
+Vehicle.v_sportbike1_yaiba_kusanagi_tyger_inline1.bikeTiltReturnSpeed: 55
+Vehicle.v_sportbike1_yaiba_kusanagi_tyger_inline1.bikeTiltSpeed: 70
+Vehicle.v_sportbike1_yaiba_kusanagi_player_02_inline0.bikeMaxTilt: 50
+Vehicle.v_sportbike1_yaiba_kusanagi_player_02_inline0.bikeTiltReturnSpeed: 55
+Vehicle.v_sportbike1_yaiba_kusanagi_player_02_inline0.bikeTiltSpeed: 70
